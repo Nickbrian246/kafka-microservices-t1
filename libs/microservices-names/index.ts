@@ -1,0 +1,6 @@
+const MICROSERVICE_NAMES = {
+  AUTH: 'AUTH_SERVICE',
+  STOCK: 'STOCK_SERVICE',
+};
+
+export default MICROSERVICE_NAMES;
